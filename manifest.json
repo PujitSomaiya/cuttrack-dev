@@ -1,7 +1,9 @@
 {
+    "id": "./",
     "name": "Shravika Half Cutting",
     "short_name": "Shravika Half Cutting",
     "start_url": ".",
+    "scope": ".",
     "display": "standalone",
     "background_color": "#FFF9F5",
     "theme_color": "#EF7F1A",
